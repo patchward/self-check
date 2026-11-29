@@ -1,6 +1,6 @@
 # fa-patchward — standalone measurement tool
 
-Version `0.2.0rc1`.
+Version `0.2.0`.
 
 fa-patchward measures a conditional silent-false-accept rate from frozen tasks, explicit agent outcomes, and separately supplied evaluator evidence. It is a measurement instrument, not a verdict layer, merge gate, model ranking, or general proof of code correctness.
 
@@ -8,9 +8,9 @@ The repository includes the strict evidence/report/verify path and a smoke adapt
 
 ## Version coordination
 
-The currently published PyPI release `fa-patchward 0.1.0` predates this strict evidence contract and uses an earlier workflow. This repository's `0.2.0rc1` source candidate is intentionally not presented as the same interface.
+The currently published PyPI release `fa-patchward 0.1.0` predates this strict evidence contract and uses an earlier workflow. This repository's `0.2.0` source release is intentionally not presented as the same interface.
 
-Until a `0.2.0rc1` package is actually published, an ordinary `pip install fa-patchward` may install the existing stable `0.1.0`. Use this repository's source instructions for the candidate. No PyPI upload is implied by this repository release.
+Until a `0.2.0` package is actually published on PyPI, an ordinary `pip install fa-patchward` may install the existing stable `0.1.0`. Use this repository's source instructions for the 0.2.0 release. No PyPI upload is implied by the GitHub source release.
 
 ## Install from source and run the test suite
 
@@ -19,7 +19,7 @@ The core package has no runtime dependencies. Dataset selection uses the optiona
 ```sh
 python -m pip wheel --no-deps --no-build-isolation . -w dist
 python -m venv .venv
-.venv/bin/python -m pip install --no-deps dist/fa_patchward-0.2.0rc1-py3-none-any.whl
+.venv/bin/python -m pip install --no-deps dist/fa_patchward-0.2.0-py3-none-any.whl
 python tests/test_gauge.py
 python tests/test_strict.py
 ```
