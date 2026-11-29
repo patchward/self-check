@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools==82.0.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fa-patchward"
+version = "0.2.0rc1"
+description = "Evidence-bound silent-false-accept measurement from explicit agent and evaluator records."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Dmitriy Kolesnikov" }]
+license = "MIT AND CC-BY-NC-4.0"
+license-files = ["LICENSE", "NOTICE"]
+keywords = ["coding-agent", "evaluation", "false-accept", "evidence", "trust"]
+dependencies = []
+
+[project.optional-dependencies]
+select = ["datasets>=2.0"]
+eval = ["swebench>=2.0"]
+
+[project.scripts]
+fa-patchward = "fa_patchward.cli:main"
+
+[project.urls]
+Repository = "https://github.com/patchward/self-check"
+Documentation = "https://github.com/patchward/self-check#readme"
+
+[tool.setuptools.packages.find]
+include = ["fa_patchward*"]

@@ -1,0 +1,3 @@
+include LICENSE NOTICE README.md WHERE_THIS_STOPS.md PROVENANCE.md PREREGISTRATION_TEMPLATE.md SECURITY.md CONTRIBUTING.md
+recursive-include adapters *.py *.md
+recursive-include tests *.py *.json
